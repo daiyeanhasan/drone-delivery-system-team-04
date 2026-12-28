@@ -5,5 +5,5 @@ Flight Mode: Manual
 Return to Home: Disabled
 Camera Resolution: 720p
 Battery Capacity: 4000 mAh
-Obstacle Detection: Disabled
+Obstacle Detection: Enabled
 Telemetry Interval: 10 seconds
