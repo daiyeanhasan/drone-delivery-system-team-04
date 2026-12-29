@@ -4,6 +4,6 @@ Payload Capacity: 1 kg
 Flight Mode: Autonomous
 Return to Home: Enabled
 Camera Resolution: 1080p
-Battery Capacity: 4000 mAh
+Battery Capacity: 5000 mAh
 Obstacle Detection: Disabled
 Telemetry Interval: 10 seconds
